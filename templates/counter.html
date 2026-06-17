@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pretty Counter</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+    }
+
+    .counter-card {
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 24px;
+        padding: 40px;
+        width: 320px;
+        text-align: center;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+
+    h1 {
+        color: white;
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+        font-weight: 600;
+    }
+
+    #count {
+        font-size: 5rem;
+        font-weight: 800;
+        color: white;
+        margin: 20px 0 30px;
+        text-shadow: 0 0 20px rgba(96,165,250,0.5);
+    }
+
+    .buttons {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    button {
+        border: none;
+        padding: 14px 20px;
+        border-radius: 14px;
+        font-size: 1.2rem;
+        font-weight: 700;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    button:hover {
+        transform: translateY(-2px);
+    }
+
+    button:active {
+        transform: scale(0.96);
+    }
+
+    .minus {
+        background: #ef4444;
+        color: white;
+    }
+
+    .reset {
+        background: #64748b;
+        color: white;
+    }
+
+    .plus {
+        background: #22c55e;
+        color: white;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="counter-card">
+    <h1>The HVC</h1>
+
+    <div id="count">0</div>
+</div>
+
+<script>
+    let count = 18;
+    const display = document.getElementById("count");
+
+    function update() {
+        display.textContent = count;
+    }
+
+    update()
+</script>
+
+</body>
+</html>
